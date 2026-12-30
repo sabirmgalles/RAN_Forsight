@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=RAN Foresight 4D
+Comment=Predictive Network Intelligence - Created By Sabir MGALLES
+Exec=sh -c 'cd "$(dirname "%k")" && python3 launcher.py'
+Icon=assets/icon.png
+Terminal=false
+Categories=Network;
